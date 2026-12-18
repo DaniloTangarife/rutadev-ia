@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RutaDev — Asistente de aprendizaje</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#chat">Ir al chat</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="./"><span class="logo" aria-hidden="true">&lt;/&gt;</span><span>Ruta<span class="accent">Dev</span><small>Tu guía de programación</small></span></a>
+      <nav aria-label="Conversaciones">
+        <button class="new" type="button" id="new-chat">＋ Nueva conversación</button>
+        <p class="nav-label">Conversación de ejemplo</p>
+        <button class="active" type="button" id="example-chat">Fundamentos de JavaScript</button>
+      </nav>
+      <div class="side-bottom"><span class="dot"></span> Maquetado HTML <small>Vista previa sin conexión a IA</small></div>
+    </aside>
+    <main id="chat" class="main">
+      <header class="topbar"><div><h1>Asistente de aprendizaje</h1><p>Aprende a tu ritmo, con criterio.</p></div><span class="tag">IA · Prototipo</span></header>
+      <section class="content" aria-label="Asistente">
+        <div class="notice" role="note"><strong>Estás interactuando con una interfaz de IA.</strong> Las respuestas pueden contener errores. Verifica los datos y no compartas contraseñas ni información personal.</div>
+        <div class="intro">
+          <span class="eyebrow">APRENDE · PRACTICA · COMPRENDE</span>
+          <h2>¿Qué vamos a<br> aprender hoy?</h2>
+          <p>Resuelve dudas sobre código, conceptos y buenas prácticas. Recibe explicaciones paso a paso y ejemplos que puedes comprobar.</p>
+          <div class="suggestions" aria-label="Sugerencias de preguntas">
+            <button type="button" data-prompt="Explícame la diferencia entre let y const con un ejemplo."><span class="tile-icon" aria-hidden="true">{ }</span><strong>Entender un concepto</strong><small>Variables y constantes en JS</small></button>
+            <button type="button" data-prompt="Ayúdame a entender un error de JavaScript."><span class="tile-icon" aria-hidden="true">!</span><strong>Depurar un error</strong><small>Encuentra la causa, no solo la solución</small></button>
+            <button type="button" data-prompt="Dame un ejercicio básico de funciones en JavaScript."><span class="tile-icon" aria-hidden="true">↗</span><strong>Practicar código</strong><small>Un reto corto y guiado</small></button>
+          </div>
+        </div>
+        <section class="messages" id="messages" aria-label="Mensajes de ejemplo" aria-live="polite">
+          <div class="msg assistant"><span class="avatar" aria-hidden="true">&lt;/&gt;</span><div><strong>RutaDev <small>Ejemplo estático</small></strong><p>¡Hola! En JavaScript, una variable declarada con <code>let</code> puede reasignarse; una declarada con <code>const</code> no puede reasignarse. ¿Quieres practicar con un ejemplo?</p></div></div>
+        </section>
+      </section>
+      <footer class="composer"><form id="chat-form"><label for="message">Tu pregunta</label><div class="input-row"><textarea id="message" rows="2" maxlength="1500" placeholder="Escribe una duda de programación..." required></textarea><button type="submit" aria-label="Enviar pregunta">Enviar ↑</button></div><p id="feedback" role="status">Prototipo: no envía mensajes a un modelo.</p></form><p class="footer-note">RutaDev · Las respuestas deben contrastarse con documentación oficial.</p></footer>
+    </main>
+  </div>
+  <script src="preview.js"></script>
+</body>
+</html>
